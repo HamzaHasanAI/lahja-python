@@ -1,0 +1,929 @@
+message,label,group_id
+وين وصل طلبي؟,Delivery,delivery_01
+مرحبا، وين وصل طلبي؟,Delivery,delivery_01
+لو سمحت، وين وصل طلبي؟,Delivery,delivery_01
+وين وصل طلبي؟ ممكن تساعدوني؟,Delivery,delivery_01
+يعطيكم العافية، وين وصل طلبي؟,Delivery,delivery_01
+عندي سؤال، وين وصل طلبي؟,Delivery,delivery_01
+وين وصل طلبي؟ بانتظار ردكم.,Delivery,delivery_01
+مساء الخير، وين وصل طلبي؟,Delivery,delivery_01
+ليش تأخر التوصيل؟,Delivery,delivery_02
+مرحبا، ليش تأخر التوصيل؟,Delivery,delivery_02
+لو سمحت، ليش تأخر التوصيل؟,Delivery,delivery_02
+ليش تأخر التوصيل؟ ممكن تساعدوني؟,Delivery,delivery_02
+يعطيكم العافية، ليش تأخر التوصيل؟,Delivery,delivery_02
+عندي سؤال، ليش تأخر التوصيل؟,Delivery,delivery_02
+ليش تأخر التوصيل؟ بانتظار ردكم.,Delivery,delivery_02
+مساء الخير، ليش تأخر التوصيل؟,Delivery,delivery_02
+متى بوصل الطرد؟,Delivery,delivery_03
+مرحبا، متى بوصل الطرد؟,Delivery,delivery_03
+لو سمحت، متى بوصل الطرد؟,Delivery,delivery_03
+متى بوصل الطرد؟ ممكن تساعدوني؟,Delivery,delivery_03
+يعطيكم العافية، متى بوصل الطرد؟,Delivery,delivery_03
+عندي سؤال، متى بوصل الطرد؟,Delivery,delivery_03
+متى بوصل الطرد؟ بانتظار ردكم.,Delivery,delivery_03
+مساء الخير، متى بوصل الطرد؟,Delivery,delivery_03
+بدي رقم تتبع الشحنة,Delivery,delivery_04
+مرحبا، بدي رقم تتبع الشحنة,Delivery,delivery_04
+لو سمحت، بدي رقم تتبع الشحنة,Delivery,delivery_04
+بدي رقم تتبع الشحنة ممكن تساعدوني؟,Delivery,delivery_04
+يعطيكم العافية، بدي رقم تتبع الشحنة,Delivery,delivery_04
+عندي سؤال، بدي رقم تتبع الشحنة,Delivery,delivery_04
+بدي رقم تتبع الشحنة بانتظار ردكم.,Delivery,delivery_04
+مساء الخير، بدي رقم تتبع الشحنة,Delivery,delivery_04
+المندوب ما اتصل فيني,Delivery,delivery_05
+مرحبا، المندوب ما اتصل فيني,Delivery,delivery_05
+لو سمحت، المندوب ما اتصل فيني,Delivery,delivery_05
+المندوب ما اتصل فيني ممكن تساعدوني؟,Delivery,delivery_05
+يعطيكم العافية، المندوب ما اتصل فيني,Delivery,delivery_05
+عندي سؤال، المندوب ما اتصل فيني,Delivery,delivery_05
+المندوب ما اتصل فيني بانتظار ردكم.,Delivery,delivery_05
+مساء الخير، المندوب ما اتصل فيني,Delivery,delivery_05
+الطلب لسه ما وصلني,Delivery,delivery_06
+مرحبا، الطلب لسه ما وصلني,Delivery,delivery_06
+لو سمحت، الطلب لسه ما وصلني,Delivery,delivery_06
+الطلب لسه ما وصلني ممكن تساعدوني؟,Delivery,delivery_06
+يعطيكم العافية، الطلب لسه ما وصلني,Delivery,delivery_06
+عندي سؤال، الطلب لسه ما وصلني,Delivery,delivery_06
+الطلب لسه ما وصلني بانتظار ردكم.,Delivery,delivery_06
+مساء الخير، الطلب لسه ما وصلني,Delivery,delivery_06
+ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+مرحبا، ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+لو سمحت، ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+ممكن تغيروا عنوان التسليم؟ ممكن تساعدوني؟,Delivery,delivery_07
+يعطيكم العافية، ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+عندي سؤال، ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+ممكن تغيروا عنوان التسليم؟ بانتظار ردكم.,Delivery,delivery_07
+مساء الخير، ممكن تغيروا عنوان التسليم؟,Delivery,delivery_07
+الشحنة واقفة بالمستودع,Delivery,delivery_08
+مرحبا، الشحنة واقفة بالمستودع,Delivery,delivery_08
+لو سمحت، الشحنة واقفة بالمستودع,Delivery,delivery_08
+الشحنة واقفة بالمستودع ممكن تساعدوني؟,Delivery,delivery_08
+يعطيكم العافية، الشحنة واقفة بالمستودع,Delivery,delivery_08
+عندي سؤال، الشحنة واقفة بالمستودع,Delivery,delivery_08
+الشحنة واقفة بالمستودع بانتظار ردكم.,Delivery,delivery_08
+مساء الخير، الشحنة واقفة بالمستودع,Delivery,delivery_08
+بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+مرحبا، بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+لو سمحت، بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+بقدر أحدد وقت استلام الطلب؟ ممكن تساعدوني؟,Delivery,delivery_09
+يعطيكم العافية، بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+عندي سؤال، بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+بقدر أحدد وقت استلام الطلب؟ بانتظار ردكم.,Delivery,delivery_09
+مساء الخير، بقدر أحدد وقت استلام الطلب؟,Delivery,delivery_09
+وصل الطلب لعنوان غلط,Delivery,delivery_10
+مرحبا، وصل الطلب لعنوان غلط,Delivery,delivery_10
+لو سمحت، وصل الطلب لعنوان غلط,Delivery,delivery_10
+وصل الطلب لعنوان غلط ممكن تساعدوني؟,Delivery,delivery_10
+يعطيكم العافية، وصل الطلب لعنوان غلط,Delivery,delivery_10
+عندي سؤال، وصل الطلب لعنوان غلط,Delivery,delivery_10
+وصل الطلب لعنوان غلط بانتظار ردكم.,Delivery,delivery_10
+مساء الخير، وصل الطلب لعنوان غلط,Delivery,delivery_10
+كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+مرحبا، كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+لو سمحت، كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+كيف أتواصل مع مندوب التوصيل؟ ممكن تساعدوني؟,Delivery,delivery_11
+يعطيكم العافية، كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+عندي سؤال، كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+كيف أتواصل مع مندوب التوصيل؟ بانتظار ردكم.,Delivery,delivery_11
+مساء الخير، كيف أتواصل مع مندوب التوصيل؟,Delivery,delivery_11
+بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+مرحبا، بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+لو سمحت، بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+بقدر أستلم طلبي من الفرع؟ ممكن تساعدوني؟,Delivery,delivery_12
+يعطيكم العافية، بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+عندي سؤال، بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+بقدر أستلم طلبي من الفرع؟ بانتظار ردكم.,Delivery,delivery_12
+مساء الخير، بقدر أستلم طلبي من الفرع؟,Delivery,delivery_12
+بدي أرجع القطعة,Returns,returns_01
+مرحبا، بدي أرجع القطعة,Returns,returns_01
+لو سمحت، بدي أرجع القطعة,Returns,returns_01
+بدي أرجع القطعة ممكن تساعدوني؟,Returns,returns_01
+يعطيكم العافية، بدي أرجع القطعة,Returns,returns_01
+عندي سؤال، بدي أرجع القطعة,Returns,returns_01
+بدي أرجع القطعة بانتظار ردكم.,Returns,returns_01
+مساء الخير، بدي أرجع القطعة,Returns,returns_01
+ممكن أبدل المقاس؟,Returns,returns_02
+مرحبا، ممكن أبدل المقاس؟,Returns,returns_02
+لو سمحت، ممكن أبدل المقاس؟,Returns,returns_02
+ممكن أبدل المقاس؟ ممكن تساعدوني؟,Returns,returns_02
+يعطيكم العافية، ممكن أبدل المقاس؟,Returns,returns_02
+عندي سؤال، ممكن أبدل المقاس؟,Returns,returns_02
+ممكن أبدل المقاس؟ بانتظار ردكم.,Returns,returns_02
+مساء الخير، ممكن أبدل المقاس؟,Returns,returns_02
+وصلني منتج مكسور,Returns,returns_03
+مرحبا، وصلني منتج مكسور,Returns,returns_03
+لو سمحت، وصلني منتج مكسور,Returns,returns_03
+وصلني منتج مكسور ممكن تساعدوني؟,Returns,returns_03
+يعطيكم العافية، وصلني منتج مكسور,Returns,returns_03
+عندي سؤال، وصلني منتج مكسور,Returns,returns_03
+وصلني منتج مكسور بانتظار ردكم.,Returns,returns_03
+مساء الخير، وصلني منتج مكسور,Returns,returns_03
+كيف أسترد ثمن المنتج؟,Returns,returns_04
+مرحبا، كيف أسترد ثمن المنتج؟,Returns,returns_04
+لو سمحت، كيف أسترد ثمن المنتج؟,Returns,returns_04
+كيف أسترد ثمن المنتج؟ ممكن تساعدوني؟,Returns,returns_04
+يعطيكم العافية، كيف أسترد ثمن المنتج؟,Returns,returns_04
+عندي سؤال، كيف أسترد ثمن المنتج؟,Returns,returns_04
+كيف أسترد ثمن المنتج؟ بانتظار ردكم.,Returns,returns_04
+مساء الخير، كيف أسترد ثمن المنتج؟,Returns,returns_04
+شو مدة السماح للإرجاع؟,Returns,returns_05
+مرحبا، شو مدة السماح للإرجاع؟,Returns,returns_05
+لو سمحت، شو مدة السماح للإرجاع؟,Returns,returns_05
+شو مدة السماح للإرجاع؟ ممكن تساعدوني؟,Returns,returns_05
+يعطيكم العافية، شو مدة السماح للإرجاع؟,Returns,returns_05
+عندي سؤال، شو مدة السماح للإرجاع؟,Returns,returns_05
+شو مدة السماح للإرجاع؟ بانتظار ردكم.,Returns,returns_05
+مساء الخير، شو مدة السماح للإرجاع؟,Returns,returns_05
+بدي ألغي طلبي,Returns,returns_06
+مرحبا، بدي ألغي طلبي,Returns,returns_06
+لو سمحت، بدي ألغي طلبي,Returns,returns_06
+بدي ألغي طلبي ممكن تساعدوني؟,Returns,returns_06
+يعطيكم العافية، بدي ألغي طلبي,Returns,returns_06
+عندي سؤال، بدي ألغي طلبي,Returns,returns_06
+بدي ألغي طلبي بانتظار ردكم.,Returns,returns_06
+مساء الخير، بدي ألغي طلبي,Returns,returns_06
+طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+مرحبا، طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+لو سمحت، طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+طلبت لون أحمر ووصلني أخضر ممكن تساعدوني؟,Returns,returns_07
+يعطيكم العافية، طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+عندي سؤال، طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+طلبت لون أحمر ووصلني أخضر بانتظار ردكم.,Returns,returns_07
+مساء الخير، طلبت لون أحمر ووصلني أخضر,Returns,returns_07
+الحذاء ضيق وبدي أستبدله,Returns,returns_08
+مرحبا، الحذاء ضيق وبدي أستبدله,Returns,returns_08
+لو سمحت، الحذاء ضيق وبدي أستبدله,Returns,returns_08
+الحذاء ضيق وبدي أستبدله ممكن تساعدوني؟,Returns,returns_08
+يعطيكم العافية، الحذاء ضيق وبدي أستبدله,Returns,returns_08
+عندي سؤال، الحذاء ضيق وبدي أستبدله,Returns,returns_08
+الحذاء ضيق وبدي أستبدله بانتظار ردكم.,Returns,returns_08
+مساء الخير، الحذاء ضيق وبدي أستبدله,Returns,returns_08
+رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+مرحبا، رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+لو سمحت، رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+رجعت الطلب ولسه ما رجعت المصاري ممكن تساعدوني؟,Returns,returns_09
+يعطيكم العافية، رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+عندي سؤال، رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+رجعت الطلب ولسه ما رجعت المصاري بانتظار ردكم.,Returns,returns_09
+مساء الخير، رجعت الطلب ولسه ما رجعت المصاري,Returns,returns_09
+هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+مرحبا، هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+لو سمحت، هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+هل الإرجاع بحاجة فاتورة؟ ممكن تساعدوني؟,Returns,returns_10
+يعطيكم العافية، هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+عندي سؤال، هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+هل الإرجاع بحاجة فاتورة؟ بانتظار ردكم.,Returns,returns_10
+مساء الخير، هل الإرجاع بحاجة فاتورة؟,Returns,returns_10
+كيف أقدم طلب استبدال؟,Returns,returns_11
+مرحبا، كيف أقدم طلب استبدال؟,Returns,returns_11
+لو سمحت، كيف أقدم طلب استبدال؟,Returns,returns_11
+كيف أقدم طلب استبدال؟ ممكن تساعدوني؟,Returns,returns_11
+يعطيكم العافية، كيف أقدم طلب استبدال؟,Returns,returns_11
+عندي سؤال، كيف أقدم طلب استبدال؟,Returns,returns_11
+كيف أقدم طلب استبدال؟ بانتظار ردكم.,Returns,returns_11
+مساء الخير، كيف أقدم طلب استبدال؟,Returns,returns_11
+القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+مرحبا، القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+لو سمحت، القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+القطعة فيها عيب تصنيع وبدي أرجعها ممكن تساعدوني؟,Returns,returns_12
+يعطيكم العافية، القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+عندي سؤال، القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+القطعة فيها عيب تصنيع وبدي أرجعها بانتظار ردكم.,Returns,returns_12
+مساء الخير، القطعة فيها عيب تصنيع وبدي أرجعها,Returns,returns_12
+مش قادر أدفع,Payment,payment_01
+مرحبا، مش قادر أدفع,Payment,payment_01
+لو سمحت، مش قادر أدفع,Payment,payment_01
+مش قادر أدفع ممكن تساعدوني؟,Payment,payment_01
+يعطيكم العافية، مش قادر أدفع,Payment,payment_01
+عندي سؤال، مش قادر أدفع,Payment,payment_01
+مش قادر أدفع بانتظار ردكم.,Payment,payment_01
+مساء الخير، مش قادر أدفع,Payment,payment_01
+انخصم المبلغ مرتين,Payment,payment_02
+مرحبا، انخصم المبلغ مرتين,Payment,payment_02
+لو سمحت، انخصم المبلغ مرتين,Payment,payment_02
+انخصم المبلغ مرتين ممكن تساعدوني؟,Payment,payment_02
+يعطيكم العافية، انخصم المبلغ مرتين,Payment,payment_02
+عندي سؤال، انخصم المبلغ مرتين,Payment,payment_02
+انخصم المبلغ مرتين بانتظار ردكم.,Payment,payment_02
+مساء الخير، انخصم المبلغ مرتين,Payment,payment_02
+بطاقتي مرفوضة عند الدفع,Payment,payment_03
+مرحبا، بطاقتي مرفوضة عند الدفع,Payment,payment_03
+لو سمحت، بطاقتي مرفوضة عند الدفع,Payment,payment_03
+بطاقتي مرفوضة عند الدفع ممكن تساعدوني؟,Payment,payment_03
+يعطيكم العافية، بطاقتي مرفوضة عند الدفع,Payment,payment_03
+عندي سؤال، بطاقتي مرفوضة عند الدفع,Payment,payment_03
+بطاقتي مرفوضة عند الدفع بانتظار ردكم.,Payment,payment_03
+مساء الخير، بطاقتي مرفوضة عند الدفع,Payment,payment_03
+بدي نسخة من الفاتورة,Payment,payment_04
+مرحبا، بدي نسخة من الفاتورة,Payment,payment_04
+لو سمحت، بدي نسخة من الفاتورة,Payment,payment_04
+بدي نسخة من الفاتورة ممكن تساعدوني؟,Payment,payment_04
+يعطيكم العافية، بدي نسخة من الفاتورة,Payment,payment_04
+عندي سؤال، بدي نسخة من الفاتورة,Payment,payment_04
+بدي نسخة من الفاتورة بانتظار ردكم.,Payment,payment_04
+مساء الخير، بدي نسخة من الفاتورة,Payment,payment_04
+كود الخصم ما بشتغل,Payment,payment_05
+مرحبا، كود الخصم ما بشتغل,Payment,payment_05
+لو سمحت، كود الخصم ما بشتغل,Payment,payment_05
+كود الخصم ما بشتغل ممكن تساعدوني؟,Payment,payment_05
+يعطيكم العافية، كود الخصم ما بشتغل,Payment,payment_05
+عندي سؤال، كود الخصم ما بشتغل,Payment,payment_05
+كود الخصم ما بشتغل بانتظار ردكم.,Payment,payment_05
+مساء الخير، كود الخصم ما بشتغل,Payment,payment_05
+بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+مرحبا، بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+لو سمحت، بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+بتقبلوا دفع عند الاستلام؟ ممكن تساعدوني؟,Payment,payment_06
+يعطيكم العافية، بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+عندي سؤال، بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+بتقبلوا دفع عند الاستلام؟ بانتظار ردكم.,Payment,payment_06
+مساء الخير، بتقبلوا دفع عند الاستلام؟,Payment,payment_06
+دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+مرحبا، دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+لو سمحت، دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+دفعت بس ما وصلني تأكيد للعملية ممكن تساعدوني؟,Payment,payment_07
+يعطيكم العافية، دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+عندي سؤال، دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+دفعت بس ما وصلني تأكيد للعملية بانتظار ردكم.,Payment,payment_07
+مساء الخير، دفعت بس ما وصلني تأكيد للعملية,Payment,payment_07
+بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+مرحبا، بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+لو سمحت، بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+بقدر أدفع بالمحفظة الإلكترونية؟ ممكن تساعدوني؟,Payment,payment_08
+يعطيكم العافية، بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+عندي سؤال، بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+بقدر أدفع بالمحفظة الإلكترونية؟ بانتظار ردكم.,Payment,payment_08
+مساء الخير، بقدر أدفع بالمحفظة الإلكترونية؟,Payment,payment_08
+كيف أغير وسيلة الدفع؟,Payment,payment_09
+مرحبا، كيف أغير وسيلة الدفع؟,Payment,payment_09
+لو سمحت، كيف أغير وسيلة الدفع؟,Payment,payment_09
+كيف أغير وسيلة الدفع؟ ممكن تساعدوني؟,Payment,payment_09
+يعطيكم العافية، كيف أغير وسيلة الدفع؟,Payment,payment_09
+عندي سؤال، كيف أغير وسيلة الدفع؟,Payment,payment_09
+كيف أغير وسيلة الدفع؟ بانتظار ردكم.,Payment,payment_09
+مساء الخير، كيف أغير وسيلة الدفع؟,Payment,payment_09
+في تقسيط للمبلغ؟,Payment,payment_10
+مرحبا، في تقسيط للمبلغ؟,Payment,payment_10
+لو سمحت، في تقسيط للمبلغ؟,Payment,payment_10
+في تقسيط للمبلغ؟ ممكن تساعدوني؟,Payment,payment_10
+يعطيكم العافية، في تقسيط للمبلغ؟,Payment,payment_10
+عندي سؤال، في تقسيط للمبلغ؟,Payment,payment_10
+في تقسيط للمبلغ؟ بانتظار ردكم.,Payment,payment_10
+مساء الخير، في تقسيط للمبلغ؟,Payment,payment_10
+وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+مرحبا، وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+لو سمحت، وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+وصلني خطأ وأنا بدفع بالفيزا ممكن تساعدوني؟,Payment,payment_11
+يعطيكم العافية، وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+عندي سؤال، وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+وصلني خطأ وأنا بدفع بالفيزا بانتظار ردكم.,Payment,payment_11
+مساء الخير، وصلني خطأ وأنا بدفع بالفيزا,Payment,payment_11
+كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+مرحبا، كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+لو سمحت، كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+كيف أضيف اسم الشركة على الفاتورة؟ ممكن تساعدوني؟,Payment,payment_12
+يعطيكم العافية، كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+عندي سؤال، كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+كيف أضيف اسم الشركة على الفاتورة؟ بانتظار ردكم.,Payment,payment_12
+مساء الخير، كيف أضيف اسم الشركة على الفاتورة؟,Payment,payment_12
+نسيت كلمة السر,Account,account_01
+مرحبا، نسيت كلمة السر,Account,account_01
+لو سمحت، نسيت كلمة السر,Account,account_01
+نسيت كلمة السر ممكن تساعدوني؟,Account,account_01
+يعطيكم العافية، نسيت كلمة السر,Account,account_01
+عندي سؤال، نسيت كلمة السر,Account,account_01
+نسيت كلمة السر بانتظار ردكم.,Account,account_01
+مساء الخير، نسيت كلمة السر,Account,account_01
+مش قادر أدخل على حسابي,Account,account_02
+مرحبا، مش قادر أدخل على حسابي,Account,account_02
+لو سمحت، مش قادر أدخل على حسابي,Account,account_02
+مش قادر أدخل على حسابي ممكن تساعدوني؟,Account,account_02
+يعطيكم العافية، مش قادر أدخل على حسابي,Account,account_02
+عندي سؤال، مش قادر أدخل على حسابي,Account,account_02
+مش قادر أدخل على حسابي بانتظار ردكم.,Account,account_02
+مساء الخير، مش قادر أدخل على حسابي,Account,account_02
+كيف أغير إيميل الحساب؟,Account,account_03
+مرحبا، كيف أغير إيميل الحساب؟,Account,account_03
+لو سمحت، كيف أغير إيميل الحساب؟,Account,account_03
+كيف أغير إيميل الحساب؟ ممكن تساعدوني؟,Account,account_03
+يعطيكم العافية، كيف أغير إيميل الحساب؟,Account,account_03
+عندي سؤال، كيف أغير إيميل الحساب؟,Account,account_03
+كيف أغير إيميل الحساب؟ بانتظار ردكم.,Account,account_03
+مساء الخير، كيف أغير إيميل الحساب؟,Account,account_03
+كود التحقق ما وصلني,Account,account_04
+مرحبا، كود التحقق ما وصلني,Account,account_04
+لو سمحت، كود التحقق ما وصلني,Account,account_04
+كود التحقق ما وصلني ممكن تساعدوني؟,Account,account_04
+يعطيكم العافية، كود التحقق ما وصلني,Account,account_04
+عندي سؤال، كود التحقق ما وصلني,Account,account_04
+كود التحقق ما وصلني بانتظار ردكم.,Account,account_04
+مساء الخير، كود التحقق ما وصلني,Account,account_04
+بدي أحذف حسابي,Account,account_05
+مرحبا، بدي أحذف حسابي,Account,account_05
+لو سمحت، بدي أحذف حسابي,Account,account_05
+بدي أحذف حسابي ممكن تساعدوني؟,Account,account_05
+يعطيكم العافية، بدي أحذف حسابي,Account,account_05
+عندي سؤال، بدي أحذف حسابي,Account,account_05
+بدي أحذف حسابي بانتظار ردكم.,Account,account_05
+مساء الخير، بدي أحذف حسابي,Account,account_05
+كيف أعمل حساب جديد؟,Account,account_06
+مرحبا، كيف أعمل حساب جديد؟,Account,account_06
+لو سمحت، كيف أعمل حساب جديد؟,Account,account_06
+كيف أعمل حساب جديد؟ ممكن تساعدوني؟,Account,account_06
+يعطيكم العافية، كيف أعمل حساب جديد؟,Account,account_06
+عندي سؤال، كيف أعمل حساب جديد؟,Account,account_06
+كيف أعمل حساب جديد؟ بانتظار ردكم.,Account,account_06
+مساء الخير، كيف أعمل حساب جديد؟,Account,account_06
+حسابي مقفل ومش قادر أفتحه,Account,account_07
+مرحبا، حسابي مقفل ومش قادر أفتحه,Account,account_07
+لو سمحت، حسابي مقفل ومش قادر أفتحه,Account,account_07
+حسابي مقفل ومش قادر أفتحه ممكن تساعدوني؟,Account,account_07
+يعطيكم العافية، حسابي مقفل ومش قادر أفتحه,Account,account_07
+عندي سؤال، حسابي مقفل ومش قادر أفتحه,Account,account_07
+حسابي مقفل ومش قادر أفتحه بانتظار ردكم.,Account,account_07
+مساء الخير، حسابي مقفل ومش قادر أفتحه,Account,account_07
+كيف أعدل رقم هاتفي؟,Account,account_08
+مرحبا، كيف أعدل رقم هاتفي؟,Account,account_08
+لو سمحت، كيف أعدل رقم هاتفي؟,Account,account_08
+كيف أعدل رقم هاتفي؟ ممكن تساعدوني؟,Account,account_08
+يعطيكم العافية، كيف أعدل رقم هاتفي؟,Account,account_08
+عندي سؤال، كيف أعدل رقم هاتفي؟,Account,account_08
+كيف أعدل رقم هاتفي؟ بانتظار ردكم.,Account,account_08
+مساء الخير، كيف أعدل رقم هاتفي؟,Account,account_08
+رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+مرحبا، رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+لو سمحت، رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+رابط إعادة تعيين كلمة المرور ما بفتح ممكن تساعدوني؟,Account,account_09
+يعطيكم العافية، رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+عندي سؤال، رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+رابط إعادة تعيين كلمة المرور ما بفتح بانتظار ردكم.,Account,account_09
+مساء الخير، رابط إعادة تعيين كلمة المرور ما بفتح,Account,account_09
+بدي أغير اسمي بالحساب,Account,account_10
+مرحبا، بدي أغير اسمي بالحساب,Account,account_10
+لو سمحت، بدي أغير اسمي بالحساب,Account,account_10
+بدي أغير اسمي بالحساب ممكن تساعدوني؟,Account,account_10
+يعطيكم العافية، بدي أغير اسمي بالحساب,Account,account_10
+عندي سؤال، بدي أغير اسمي بالحساب,Account,account_10
+بدي أغير اسمي بالحساب بانتظار ردكم.,Account,account_10
+مساء الخير، بدي أغير اسمي بالحساب,Account,account_10
+كل ما أسجل دخول بطلعني الموقع,Account,account_11
+مرحبا، كل ما أسجل دخول بطلعني الموقع,Account,account_11
+لو سمحت، كل ما أسجل دخول بطلعني الموقع,Account,account_11
+كل ما أسجل دخول بطلعني الموقع ممكن تساعدوني؟,Account,account_11
+يعطيكم العافية، كل ما أسجل دخول بطلعني الموقع,Account,account_11
+عندي سؤال، كل ما أسجل دخول بطلعني الموقع,Account,account_11
+كل ما أسجل دخول بطلعني الموقع بانتظار ردكم.,Account,account_11
+مساء الخير، كل ما أسجل دخول بطلعني الموقع,Account,account_11
+كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+مرحبا، كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+لو سمحت، كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+كيف أعمل تسجيل خروج من كل الأجهزة؟ ممكن تساعدوني؟,Account,account_12
+يعطيكم العافية، كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+عندي سؤال، كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+كيف أعمل تسجيل خروج من كل الأجهزة؟ بانتظار ردكم.,Account,account_12
+مساء الخير، كيف أعمل تسجيل خروج من كل الأجهزة؟,Account,account_12
+عندكم لون أسود؟,Product,product_01
+مرحبا، عندكم لون أسود؟,Product,product_01
+لو سمحت، عندكم لون أسود؟,Product,product_01
+عندكم لون أسود؟ ممكن تساعدوني؟,Product,product_01
+يعطيكم العافية، عندكم لون أسود؟,Product,product_01
+عندي سؤال، عندكم لون أسود؟,Product,product_01
+عندكم لون أسود؟ بانتظار ردكم.,Product,product_01
+مساء الخير، عندكم لون أسود؟,Product,product_01
+كم سعر المنتج؟,Product,product_02
+مرحبا، كم سعر المنتج؟,Product,product_02
+لو سمحت، كم سعر المنتج؟,Product,product_02
+كم سعر المنتج؟ ممكن تساعدوني؟,Product,product_02
+يعطيكم العافية، كم سعر المنتج؟,Product,product_02
+عندي سؤال، كم سعر المنتج؟,Product,product_02
+كم سعر المنتج؟ بانتظار ردكم.,Product,product_02
+مساء الخير، كم سعر المنتج؟,Product,product_02
+المقاس الكبير متوفر؟,Product,product_03
+مرحبا، المقاس الكبير متوفر؟,Product,product_03
+لو سمحت، المقاس الكبير متوفر؟,Product,product_03
+المقاس الكبير متوفر؟ ممكن تساعدوني؟,Product,product_03
+يعطيكم العافية، المقاس الكبير متوفر؟,Product,product_03
+عندي سؤال، المقاس الكبير متوفر؟,Product,product_03
+المقاس الكبير متوفر؟ بانتظار ردكم.,Product,product_03
+مساء الخير، المقاس الكبير متوفر؟,Product,product_03
+شو مواصفات الجهاز؟,Product,product_04
+مرحبا، شو مواصفات الجهاز؟,Product,product_04
+لو سمحت، شو مواصفات الجهاز؟,Product,product_04
+شو مواصفات الجهاز؟ ممكن تساعدوني؟,Product,product_04
+يعطيكم العافية، شو مواصفات الجهاز؟,Product,product_04
+عندي سؤال، شو مواصفات الجهاز؟,Product,product_04
+شو مواصفات الجهاز؟ بانتظار ردكم.,Product,product_04
+مساء الخير، شو مواصفات الجهاز؟,Product,product_04
+متى برجع المنتج للمخزون؟,Product,product_05
+مرحبا، متى برجع المنتج للمخزون؟,Product,product_05
+لو سمحت، متى برجع المنتج للمخزون؟,Product,product_05
+متى برجع المنتج للمخزون؟ ممكن تساعدوني؟,Product,product_05
+يعطيكم العافية، متى برجع المنتج للمخزون؟,Product,product_05
+عندي سؤال، متى برجع المنتج للمخزون؟,Product,product_05
+متى برجع المنتج للمخزون؟ بانتظار ردكم.,Product,product_05
+مساء الخير، متى برجع المنتج للمخزون؟,Product,product_05
+شو نوع قماش القميص؟,Product,product_06
+مرحبا، شو نوع قماش القميص؟,Product,product_06
+لو سمحت، شو نوع قماش القميص؟,Product,product_06
+شو نوع قماش القميص؟ ممكن تساعدوني؟,Product,product_06
+يعطيكم العافية، شو نوع قماش القميص؟,Product,product_06
+عندي سؤال، شو نوع قماش القميص؟,Product,product_06
+شو نوع قماش القميص؟ بانتظار ردكم.,Product,product_06
+مساء الخير، شو نوع قماش القميص؟,Product,product_06
+عندكم جدول للمقاسات؟,Product,product_07
+مرحبا، عندكم جدول للمقاسات؟,Product,product_07
+لو سمحت، عندكم جدول للمقاسات؟,Product,product_07
+عندكم جدول للمقاسات؟ ممكن تساعدوني؟,Product,product_07
+يعطيكم العافية، عندكم جدول للمقاسات؟,Product,product_07
+عندي سؤال، عندكم جدول للمقاسات؟,Product,product_07
+عندكم جدول للمقاسات؟ بانتظار ردكم.,Product,product_07
+مساء الخير، عندكم جدول للمقاسات؟,Product,product_07
+هل المنتج عليه ضمان؟,Product,product_08
+مرحبا، هل المنتج عليه ضمان؟,Product,product_08
+لو سمحت، هل المنتج عليه ضمان؟,Product,product_08
+هل المنتج عليه ضمان؟ ممكن تساعدوني؟,Product,product_08
+يعطيكم العافية، هل المنتج عليه ضمان؟,Product,product_08
+عندي سؤال، هل المنتج عليه ضمان؟,Product,product_08
+هل المنتج عليه ضمان؟ بانتظار ردكم.,Product,product_08
+مساء الخير، هل المنتج عليه ضمان؟,Product,product_08
+بدي أعرف الألوان المتاحة,Product,product_09
+مرحبا، بدي أعرف الألوان المتاحة,Product,product_09
+لو سمحت، بدي أعرف الألوان المتاحة,Product,product_09
+بدي أعرف الألوان المتاحة ممكن تساعدوني؟,Product,product_09
+يعطيكم العافية، بدي أعرف الألوان المتاحة,Product,product_09
+عندي سؤال، بدي أعرف الألوان المتاحة,Product,product_09
+بدي أعرف الألوان المتاحة بانتظار ردكم.,Product,product_09
+مساء الخير، بدي أعرف الألوان المتاحة,Product,product_09
+ممكن صور أوضح للقطعة؟,Product,product_10
+مرحبا، ممكن صور أوضح للقطعة؟,Product,product_10
+لو سمحت، ممكن صور أوضح للقطعة؟,Product,product_10
+ممكن صور أوضح للقطعة؟ ممكن تساعدوني؟,Product,product_10
+يعطيكم العافية، ممكن صور أوضح للقطعة؟,Product,product_10
+عندي سؤال، ممكن صور أوضح للقطعة؟,Product,product_10
+ممكن صور أوضح للقطعة؟ بانتظار ردكم.,Product,product_10
+مساء الخير، ممكن صور أوضح للقطعة؟,Product,product_10
+هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+مرحبا، هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+لو سمحت، هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+هل هاد الشاحن مناسب لجهازي؟ ممكن تساعدوني؟,Product,product_11
+يعطيكم العافية، هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+عندي سؤال، هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+هل هاد الشاحن مناسب لجهازي؟ بانتظار ردكم.,Product,product_11
+مساء الخير، هل هاد الشاحن مناسب لجهازي؟,Product,product_11
+القطعة مقاومة للماء؟,Product,product_12
+مرحبا، القطعة مقاومة للماء؟,Product,product_12
+لو سمحت، القطعة مقاومة للماء؟,Product,product_12
+القطعة مقاومة للماء؟ ممكن تساعدوني؟,Product,product_12
+يعطيكم العافية، القطعة مقاومة للماء؟,Product,product_12
+عندي سؤال، القطعة مقاومة للماء؟,Product,product_12
+القطعة مقاومة للماء؟ بانتظار ردكم.,Product,product_12
+مساء الخير، القطعة مقاومة للماء؟,Product,product_12
+كم تكلفة الشحن؟,Shipping,shipping_01
+مرحبا، كم تكلفة الشحن؟,Shipping,shipping_01
+لو سمحت، كم تكلفة الشحن؟,Shipping,shipping_01
+كم تكلفة الشحن؟ ممكن تساعدوني؟,Shipping,shipping_01
+يعطيكم العافية، كم تكلفة الشحن؟,Shipping,shipping_01
+عندي سؤال، كم تكلفة الشحن؟,Shipping,shipping_01
+كم تكلفة الشحن؟ بانتظار ردكم.,Shipping,shipping_01
+مساء الخير، كم تكلفة الشحن؟,Shipping,shipping_01
+بتوصلوا لإربد؟,Shipping,shipping_02
+مرحبا، بتوصلوا لإربد؟,Shipping,shipping_02
+لو سمحت، بتوصلوا لإربد؟,Shipping,shipping_02
+بتوصلوا لإربد؟ ممكن تساعدوني؟,Shipping,shipping_02
+يعطيكم العافية، بتوصلوا لإربد؟,Shipping,shipping_02
+عندي سؤال، بتوصلوا لإربد؟,Shipping,shipping_02
+بتوصلوا لإربد؟ بانتظار ردكم.,Shipping,shipping_02
+مساء الخير، بتوصلوا لإربد؟,Shipping,shipping_02
+في شحن خارج الأردن؟,Shipping,shipping_03
+مرحبا، في شحن خارج الأردن؟,Shipping,shipping_03
+لو سمحت، في شحن خارج الأردن؟,Shipping,shipping_03
+في شحن خارج الأردن؟ ممكن تساعدوني؟,Shipping,shipping_03
+يعطيكم العافية، في شحن خارج الأردن؟,Shipping,shipping_03
+عندي سؤال، في شحن خارج الأردن؟,Shipping,shipping_03
+في شحن خارج الأردن؟ بانتظار ردكم.,Shipping,shipping_03
+مساء الخير، في شحن خارج الأردن؟,Shipping,shipping_03
+كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+مرحبا، كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+لو سمحت، كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+كم يوم عادة بياخد الشحن؟ ممكن تساعدوني؟,Shipping,shipping_04
+يعطيكم العافية، كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+عندي سؤال، كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+كم يوم عادة بياخد الشحن؟ بانتظار ردكم.,Shipping,shipping_04
+مساء الخير، كم يوم عادة بياخد الشحن؟,Shipping,shipping_04
+الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+مرحبا، الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+لو سمحت، الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟ ممكن تساعدوني؟,Shipping,shipping_05
+يعطيكم العافية، الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+عندي سؤال، الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟ بانتظار ردكم.,Shipping,shipping_05
+مساء الخير، الشحن مجاني إذا طلبت بأكثر من خمسين دينار؟,Shipping,shipping_05
+في خدمة شحن سريع؟,Shipping,shipping_06
+مرحبا، في خدمة شحن سريع؟,Shipping,shipping_06
+لو سمحت، في خدمة شحن سريع؟,Shipping,shipping_06
+في خدمة شحن سريع؟ ممكن تساعدوني؟,Shipping,shipping_06
+يعطيكم العافية، في خدمة شحن سريع؟,Shipping,shipping_06
+عندي سؤال، في خدمة شحن سريع؟,Shipping,shipping_06
+في خدمة شحن سريع؟ بانتظار ردكم.,Shipping,shipping_06
+مساء الخير، في خدمة شحن سريع؟,Shipping,shipping_06
+بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+مرحبا، بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+لو سمحت، بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+بتوصلوا أيام الجمعة؟ ممكن تساعدوني؟,Shipping,shipping_07
+يعطيكم العافية، بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+عندي سؤال، بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+بتوصلوا أيام الجمعة؟ بانتظار ردكم.,Shipping,shipping_07
+مساء الخير، بتوصلوا أيام الجمعة؟,Shipping,shipping_07
+أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+مرحبا، أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+لو سمحت، أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+أي شركة شحن بتتعاملوا معها؟ ممكن تساعدوني؟,Shipping,shipping_08
+يعطيكم العافية، أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+عندي سؤال، أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+أي شركة شحن بتتعاملوا معها؟ بانتظار ردكم.,Shipping,shipping_08
+مساء الخير، أي شركة شحن بتتعاملوا معها؟,Shipping,shipping_08
+في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+مرحبا، في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+لو سمحت، في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+في رسوم إضافية للتوصيل للقرى؟ ممكن تساعدوني؟,Shipping,shipping_09
+يعطيكم العافية، في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+عندي سؤال، في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+في رسوم إضافية للتوصيل للقرى؟ بانتظار ردكم.,Shipping,shipping_09
+مساء الخير، في رسوم إضافية للتوصيل للقرى؟,Shipping,shipping_09
+هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+مرحبا، هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+لو سمحت، هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+هل بتشحنوا منتجات مبردة؟ ممكن تساعدوني؟,Shipping,shipping_10
+يعطيكم العافية، هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+عندي سؤال، هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+هل بتشحنوا منتجات مبردة؟ بانتظار ردكم.,Shipping,shipping_10
+مساء الخير، هل بتشحنوا منتجات مبردة؟,Shipping,shipping_10
+شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+مرحبا، شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+لو سمحت، شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+شو الدول اللي بتشحنوا إلها؟ ممكن تساعدوني؟,Shipping,shipping_11
+يعطيكم العافية، شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+عندي سؤال، شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+شو الدول اللي بتشحنوا إلها؟ بانتظار ردكم.,Shipping,shipping_11
+مساء الخير، شو الدول اللي بتشحنوا إلها؟,Shipping,shipping_11
+في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+مرحبا، في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+لو سمحت، في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+في حد أدنى للطلب عشان التوصيل؟ ممكن تساعدوني؟,Shipping,shipping_12
+يعطيكم العافية، في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+عندي سؤال، في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+في حد أدنى للطلب عشان التوصيل؟ بانتظار ردكم.,Shipping,shipping_12
+مساء الخير، في حد أدنى للطلب عشان التوصيل؟,Shipping,shipping_12
+هل في صور أوضح للمنتج؟,Product,product_extra_01
+مرحبا، هل في صور أوضح للمنتج؟,Product,product_extra_01
+لو سمحت، هل في صور أوضح للمنتج؟,Product,product_extra_01
+هل في صور أوضح للمنتج؟ ممكن تساعدوني؟,Product,product_extra_01
+يعطيكم العافية، هل في صور أوضح للمنتج؟,Product,product_extra_01
+عندي سؤال، هل في صور أوضح للمنتج؟,Product,product_extra_01
+هل في صور أوضح للمنتج؟ بانتظار ردكم.,Product,product_extra_01
+مساء الخير، هل في صور أوضح للمنتج؟,Product,product_extra_01
+البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+مرحبا، البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+لو سمحت، البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+البلوزة مصنوعة من أي قماش؟ ممكن تساعدوني؟,Product,product_extra_02
+يعطيكم العافية، البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+عندي سؤال، البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+البلوزة مصنوعة من أي قماش؟ بانتظار ردكم.,Product,product_extra_02
+مساء الخير، البلوزة مصنوعة من أي قماش؟,Product,product_extra_02
+بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+مرحبا، بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+لو سمحت، بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+بدي أعرف طول وعرض الطاولة ممكن تساعدوني؟,Product,product_extra_03
+يعطيكم العافية، بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+عندي سؤال، بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+بدي أعرف طول وعرض الطاولة بانتظار ردكم.,Product,product_extra_03
+مساء الخير، بدي أعرف طول وعرض الطاولة,Product,product_extra_03
+هل الساعة ضد الماء؟,Product,product_extra_04
+مرحبا، هل الساعة ضد الماء؟,Product,product_extra_04
+لو سمحت، هل الساعة ضد الماء؟,Product,product_extra_04
+هل الساعة ضد الماء؟ ممكن تساعدوني؟,Product,product_extra_04
+يعطيكم العافية، هل الساعة ضد الماء؟,Product,product_extra_04
+عندي سؤال، هل الساعة ضد الماء؟,Product,product_extra_04
+هل الساعة ضد الماء؟ بانتظار ردكم.,Product,product_extra_04
+مساء الخير، هل الساعة ضد الماء؟,Product,product_extra_04
+هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+مرحبا، هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+لو سمحت، هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+هل السماعة مناسبة لجهاز سامسونج؟ ممكن تساعدوني؟,Product,product_extra_05
+يعطيكم العافية، هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+عندي سؤال، هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+هل السماعة مناسبة لجهاز سامسونج؟ بانتظار ردكم.,Product,product_extra_05
+مساء الخير، هل السماعة مناسبة لجهاز سامسونج؟,Product,product_extra_05
+ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+مرحبا، ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+لو سمحت، ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+ممكن تفاصيل عن بطارية اللابتوب؟ ممكن تساعدوني؟,Product,product_extra_06
+يعطيكم العافية، ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+عندي سؤال، ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+ممكن تفاصيل عن بطارية اللابتوب؟ بانتظار ردكم.,Product,product_extra_06
+مساء الخير، ممكن تفاصيل عن بطارية اللابتوب؟,Product,product_extra_06
+كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+مرحبا، كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+لو سمحت، كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+كم سعر القطعة باللون الأزرق؟ ممكن تساعدوني؟,Product,product_extra_07
+يعطيكم العافية، كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+عندي سؤال، كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+كم سعر القطعة باللون الأزرق؟ بانتظار ردكم.,Product,product_extra_07
+مساء الخير، كم سعر القطعة باللون الأزرق؟,Product,product_extra_07
+هل القياس ٤٢ موجود؟,Product,product_extra_08
+مرحبا، هل القياس ٤٢ موجود؟,Product,product_extra_08
+لو سمحت، هل القياس ٤٢ موجود؟,Product,product_extra_08
+هل القياس ٤٢ موجود؟ ممكن تساعدوني؟,Product,product_extra_08
+يعطيكم العافية، هل القياس ٤٢ موجود؟,Product,product_extra_08
+عندي سؤال، هل القياس ٤٢ موجود؟,Product,product_extra_08
+هل القياس ٤٢ موجود؟ بانتظار ردكم.,Product,product_extra_08
+مساء الخير، هل القياس ٤٢ موجود؟,Product,product_extra_08
+الجاكيت متوفر بالفرع؟,Product,product_extra_09
+مرحبا، الجاكيت متوفر بالفرع؟,Product,product_extra_09
+لو سمحت، الجاكيت متوفر بالفرع؟,Product,product_extra_09
+الجاكيت متوفر بالفرع؟ ممكن تساعدوني؟,Product,product_extra_09
+يعطيكم العافية، الجاكيت متوفر بالفرع؟,Product,product_extra_09
+عندي سؤال، الجاكيت متوفر بالفرع؟,Product,product_extra_09
+الجاكيت متوفر بالفرع؟ بانتظار ردكم.,Product,product_extra_09
+مساء الخير، الجاكيت متوفر بالفرع؟,Product,product_extra_09
+شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+مرحبا، شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+لو سمحت، شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+شو الفرق بين هاد الموديل والقديم؟ ممكن تساعدوني؟,Product,product_extra_10
+يعطيكم العافية، شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+عندي سؤال، شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+شو الفرق بين هاد الموديل والقديم؟ بانتظار ردكم.,Product,product_extra_10
+مساء الخير، شو الفرق بين هاد الموديل والقديم؟,Product,product_extra_10
+هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+مرحبا، هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+لو سمحت، هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+هل الشاشة تدعم دقة 4K؟ ممكن تساعدوني؟,Product,product_extra_11
+يعطيكم العافية، هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+عندي سؤال، هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+هل الشاشة تدعم دقة 4K؟ بانتظار ردكم.,Product,product_extra_11
+مساء الخير، هل الشاشة تدعم دقة 4K؟,Product,product_extra_11
+هل الجهاز بكفالة سنة؟,Product,product_extra_12
+مرحبا، هل الجهاز بكفالة سنة؟,Product,product_extra_12
+لو سمحت، هل الجهاز بكفالة سنة؟,Product,product_extra_12
+هل الجهاز بكفالة سنة؟ ممكن تساعدوني؟,Product,product_extra_12
+يعطيكم العافية، هل الجهاز بكفالة سنة؟,Product,product_extra_12
+عندي سؤال، هل الجهاز بكفالة سنة؟,Product,product_extra_12
+هل الجهاز بكفالة سنة؟ بانتظار ردكم.,Product,product_extra_12
+مساء الخير، هل الجهاز بكفالة سنة؟,Product,product_extra_12
+في صورة للمنتج من الخلف؟,Product,product_extra_13
+مرحبا، في صورة للمنتج من الخلف؟,Product,product_extra_13
+لو سمحت، في صورة للمنتج من الخلف؟,Product,product_extra_13
+في صورة للمنتج من الخلف؟ ممكن تساعدوني؟,Product,product_extra_13
+يعطيكم العافية، في صورة للمنتج من الخلف؟,Product,product_extra_13
+عندي سؤال، في صورة للمنتج من الخلف؟,Product,product_extra_13
+في صورة للمنتج من الخلف؟ بانتظار ردكم.,Product,product_extra_13
+مساء الخير، في صورة للمنتج من الخلف؟,Product,product_extra_13
+متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+مرحبا، متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+لو سمحت، متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+متى تتوفر الكمية الجديدة؟ ممكن تساعدوني؟,Product,product_extra_14
+يعطيكم العافية، متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+عندي سؤال، متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+متى تتوفر الكمية الجديدة؟ بانتظار ردكم.,Product,product_extra_14
+مساء الخير، متى تتوفر الكمية الجديدة؟,Product,product_extra_14
+شو وزن الجهاز؟,Product,product_extra_15
+مرحبا، شو وزن الجهاز؟,Product,product_extra_15
+لو سمحت، شو وزن الجهاز؟,Product,product_extra_15
+شو وزن الجهاز؟ ممكن تساعدوني؟,Product,product_extra_15
+يعطيكم العافية، شو وزن الجهاز؟,Product,product_extra_15
+عندي سؤال، شو وزن الجهاز؟,Product,product_extra_15
+شو وزن الجهاز؟ بانتظار ردكم.,Product,product_extra_15
+مساء الخير، شو وزن الجهاز؟,Product,product_extra_15
+القطعة أصلية ولا تقليد؟,Product,product_extra_16
+مرحبا، القطعة أصلية ولا تقليد؟,Product,product_extra_16
+لو سمحت، القطعة أصلية ولا تقليد؟,Product,product_extra_16
+القطعة أصلية ولا تقليد؟ ممكن تساعدوني؟,Product,product_extra_16
+يعطيكم العافية، القطعة أصلية ولا تقليد؟,Product,product_extra_16
+عندي سؤال، القطعة أصلية ولا تقليد؟,Product,product_extra_16
+القطعة أصلية ولا تقليد؟ بانتظار ردكم.,Product,product_extra_16
+مساء الخير، القطعة أصلية ولا تقليد؟,Product,product_extra_16
+المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+مرحبا، المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+لو سمحت، المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+المنتج مكسور وبدي أرجعه ممكن تساعدوني؟,Returns,returns_extra_01
+يعطيكم العافية، المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+عندي سؤال، المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+المنتج مكسور وبدي أرجعه بانتظار ردكم.,Returns,returns_extra_01
+مساء الخير، المنتج مكسور وبدي أرجعه,Returns,returns_extra_01
+استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+مرحبا، استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+لو سمحت، استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+استلمت اللون الغلط وبدي أبدله ممكن تساعدوني؟,Returns,returns_extra_02
+يعطيكم العافية، استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+عندي سؤال، استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+استلمت اللون الغلط وبدي أبدله بانتظار ردكم.,Returns,returns_extra_02
+مساء الخير، استلمت اللون الغلط وبدي أبدله,Returns,returns_extra_02
+القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+مرحبا، القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+لو سمحت، القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+القطعة لا تعمل وأريد استرداد المال ممكن تساعدوني؟,Returns,returns_extra_03
+يعطيكم العافية، القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+عندي سؤال، القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+القطعة لا تعمل وأريد استرداد المال بانتظار ردكم.,Returns,returns_extra_03
+مساء الخير، القطعة لا تعمل وأريد استرداد المال,Returns,returns_extra_03
+بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+مرحبا، بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+لو سمحت، بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+بدي أرجع الحذاء لأنه ضيق ممكن تساعدوني؟,Returns,returns_extra_04
+يعطيكم العافية، بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+عندي سؤال، بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+بدي أرجع الحذاء لأنه ضيق بانتظار ردكم.,Returns,returns_extra_04
+مساء الخير، بدي أرجع الحذاء لأنه ضيق,Returns,returns_extra_04
+كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+مرحبا، كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+لو سمحت، كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+كيف أعمل طلب إرجاع؟ ممكن تساعدوني؟,Returns,returns_extra_05
+يعطيكم العافية، كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+عندي سؤال، كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+كيف أعمل طلب إرجاع؟ بانتظار ردكم.,Returns,returns_extra_05
+مساء الخير، كيف أعمل طلب إرجاع؟,Returns,returns_extra_05
+متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+مرحبا، متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+لو سمحت، متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+متى ترجعوا لي المبلغ؟ ممكن تساعدوني؟,Returns,returns_extra_06
+يعطيكم العافية، متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+عندي سؤال، متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+متى ترجعوا لي المبلغ؟ بانتظار ردكم.,Returns,returns_extra_06
+مساء الخير، متى ترجعوا لي المبلغ؟,Returns,returns_extra_06
+استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+مرحبا، استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+لو سمحت، استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+استلمت غير اللي طلبته، كيف أبدله؟ ممكن تساعدوني؟,Returns,returns_extra_07
+يعطيكم العافية، استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+عندي سؤال، استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+استلمت غير اللي طلبته، كيف أبدله؟ بانتظار ردكم.,Returns,returns_extra_07
+مساء الخير، استلمت غير اللي طلبته، كيف أبدله؟,Returns,returns_extra_07
+وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+مرحبا، وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+لو سمحت، وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+وصل المنتج تالف وبدي تعويض ممكن تساعدوني؟,Returns,returns_extra_08
+يعطيكم العافية، وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+عندي سؤال، وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+وصل المنتج تالف وبدي تعويض بانتظار ردكم.,Returns,returns_extra_08
+مساء الخير، وصل المنتج تالف وبدي تعويض,Returns,returns_extra_08
+بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+مرحبا، بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+لو سمحت، بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+بدّي قياس أكبر بدل الموجود ممكن تساعدوني؟,Returns,returns_extra_09
+يعطيكم العافية، بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+عندي سؤال، بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+بدّي قياس أكبر بدل الموجود بانتظار ردكم.,Returns,returns_extra_09
+مساء الخير، بدّي قياس أكبر بدل الموجود,Returns,returns_extra_09
+بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+مرحبا، بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+لو سمحت، بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+بقدر ألغي الطلب وأسترد فلوسي؟ ممكن تساعدوني؟,Returns,returns_extra_10
+يعطيكم العافية، بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+عندي سؤال، بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+بقدر ألغي الطلب وأسترد فلوسي؟ بانتظار ردكم.,Returns,returns_extra_10
+مساء الخير، بقدر ألغي الطلب وأسترد فلوسي؟,Returns,returns_extra_10
+رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+مرحبا، رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+لو سمحت، رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+رجعت القطعة من أسبوع ولم يصلني المبلغ ممكن تساعدوني؟,Returns,returns_extra_11
+يعطيكم العافية، رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+عندي سؤال، رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+رجعت القطعة من أسبوع ولم يصلني المبلغ بانتظار ردكم.,Returns,returns_extra_11
+مساء الخير، رجعت القطعة من أسبوع ولم يصلني المبلغ,Returns,returns_extra_11
+هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+مرحبا، هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+لو سمحت، هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+هل الاستبدال عليه رسوم؟ ممكن تساعدوني؟,Returns,returns_extra_12
+يعطيكم العافية، هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+عندي سؤال، هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+هل الاستبدال عليه رسوم؟ بانتظار ردكم.,Returns,returns_extra_12
+مساء الخير، هل الاستبدال عليه رسوم؟,Returns,returns_extra_12
+اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+مرحبا، اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+لو سمحت، اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+اللون ما عجبني وبدي أرجعه ممكن تساعدوني؟,Returns,returns_extra_13
+يعطيكم العافية، اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+عندي سؤال، اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+اللون ما عجبني وبدي أرجعه بانتظار ردكم.,Returns,returns_extra_13
+مساء الخير، اللون ما عجبني وبدي أرجعه,Returns,returns_extra_13
+المنتج فيه عيب تصنيع,Returns,returns_extra_14
+مرحبا، المنتج فيه عيب تصنيع,Returns,returns_extra_14
+لو سمحت، المنتج فيه عيب تصنيع,Returns,returns_extra_14
+المنتج فيه عيب تصنيع ممكن تساعدوني؟,Returns,returns_extra_14
+يعطيكم العافية، المنتج فيه عيب تصنيع,Returns,returns_extra_14
+عندي سؤال، المنتج فيه عيب تصنيع,Returns,returns_extra_14
+المنتج فيه عيب تصنيع بانتظار ردكم.,Returns,returns_extra_14
+مساء الخير، المنتج فيه عيب تصنيع,Returns,returns_extra_14
+وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+مرحبا، وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+لو سمحت، وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+وصلني صندوق ناقص قطعة وبدي استرجاع ممكن تساعدوني؟,Returns,returns_extra_15
+يعطيكم العافية، وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+عندي سؤال، وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+وصلني صندوق ناقص قطعة وبدي استرجاع بانتظار ردكم.,Returns,returns_extra_15
+مساء الخير، وصلني صندوق ناقص قطعة وبدي استرجاع,Returns,returns_extra_15
+كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+مرحبا، كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+لو سمحت، كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+كيف أرجع منتج اشتريته أونلاين؟ ممكن تساعدوني؟,Returns,returns_extra_16
+يعطيكم العافية، كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+عندي سؤال، كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+كيف أرجع منتج اشتريته أونلاين؟ بانتظار ردكم.,Returns,returns_extra_16
+مساء الخير، كيف أرجع منتج اشتريته أونلاين؟,Returns,returns_extra_16
+رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+مرحبا، رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+لو سمحت، رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+رمز الخصم ما بقبل الطلب ممكن تساعدوني؟,Payment,payment_extra_01
+يعطيكم العافية، رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+عندي سؤال، رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+رمز الخصم ما بقبل الطلب بانتظار ردكم.,Payment,payment_extra_01
+مساء الخير، رمز الخصم ما بقبل الطلب,Payment,payment_extra_01
+ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+مرحبا، ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+لو سمحت، ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+ليش الكوبون بيعطيني خطأ؟ ممكن تساعدوني؟,Payment,payment_extra_02
+يعطيكم العافية، ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+عندي سؤال، ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+ليش الكوبون بيعطيني خطأ؟ بانتظار ردكم.,Payment,payment_extra_02
+مساء الخير، ليش الكوبون بيعطيني خطأ؟,Payment,payment_extra_02
+دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+مرحبا، دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+لو سمحت، دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+دفعت بالبطاقة وخصمتوا المبلغ مرتين ممكن تساعدوني؟,Payment,payment_extra_03
+يعطيكم العافية، دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+عندي سؤال، دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+دفعت بالبطاقة وخصمتوا المبلغ مرتين بانتظار ردكم.,Payment,payment_extra_03
+مساء الخير، دفعت بالبطاقة وخصمتوا المبلغ مرتين,Payment,payment_extra_03
+ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+مرحبا، ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+لو سمحت، ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+ما وصلتني فاتورة الشراء ممكن تساعدوني؟,Payment,payment_extra_04
+يعطيكم العافية، ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+عندي سؤال، ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+ما وصلتني فاتورة الشراء بانتظار ردكم.,Payment,payment_extra_04
+مساء الخير، ما وصلتني فاتورة الشراء,Payment,payment_extra_04
+بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+مرحبا، بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+لو سمحت، بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+بقدر أدفع نقدًا عند الاستلام؟ ممكن تساعدوني؟,Payment,payment_extra_05
+يعطيكم العافية، بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+عندي سؤال، بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+بقدر أدفع نقدًا عند الاستلام؟ بانتظار ردكم.,Payment,payment_extra_05
+مساء الخير، بقدر أدفع نقدًا عند الاستلام؟,Payment,payment_extra_05
+دفعة البنك فشلت,Payment,payment_extra_06
+مرحبا، دفعة البنك فشلت,Payment,payment_extra_06
+لو سمحت، دفعة البنك فشلت,Payment,payment_extra_06
+دفعة البنك فشلت ممكن تساعدوني؟,Payment,payment_extra_06
+يعطيكم العافية، دفعة البنك فشلت,Payment,payment_extra_06
+عندي سؤال، دفعة البنك فشلت,Payment,payment_extra_06
+دفعة البنك فشلت بانتظار ردكم.,Payment,payment_extra_06
+مساء الخير، دفعة البنك فشلت,Payment,payment_extra_06
+كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+مرحبا، كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+لو سمحت، كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+كيف أستخدم قسيمة الخصم؟ ممكن تساعدوني؟,Payment,payment_extra_07
+يعطيكم العافية، كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+عندي سؤال، كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+كيف أستخدم قسيمة الخصم؟ بانتظار ردكم.,Payment,payment_extra_07
+مساء الخير، كيف أستخدم قسيمة الخصم؟,Payment,payment_extra_07
+شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+مرحبا، شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+لو سمحت، شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+شو طرق الدفع المتوفرة؟ ممكن تساعدوني؟,Payment,payment_extra_08
+يعطيكم العافية، شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+عندي سؤال، شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+شو طرق الدفع المتوفرة؟ بانتظار ردكم.,Payment,payment_extra_08
+مساء الخير، شو طرق الدفع المتوفرة؟,Payment,payment_extra_08
+بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+مرحبا، بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+لو سمحت، بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+بطاقة الائتمان ما عم تنقبل ممكن تساعدوني؟,Payment,payment_extra_09
+يعطيكم العافية، بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+عندي سؤال، بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+بطاقة الائتمان ما عم تنقبل بانتظار ردكم.,Payment,payment_extra_09
+مساء الخير، بطاقة الائتمان ما عم تنقبل,Payment,payment_extra_09
+بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+مرحبا، بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+لو سمحت، بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+بدي أقسّط المبلغ على دفعات ممكن تساعدوني؟,Payment,payment_extra_10
+يعطيكم العافية، بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+عندي سؤال، بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+بدي أقسّط المبلغ على دفعات بانتظار ردكم.,Payment,payment_extra_10
+مساء الخير، بدي أقسّط المبلغ على دفعات,Payment,payment_extra_10
+المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+مرحبا، المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+لو سمحت، المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+المبلغ انسحب بس الطلب ما تأكد ممكن تساعدوني؟,Payment,payment_extra_11
+يعطيكم العافية، المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+عندي سؤال، المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+المبلغ انسحب بس الطلب ما تأكد بانتظار ردكم.,Payment,payment_extra_11
+مساء الخير، المبلغ انسحب بس الطلب ما تأكد,Payment,payment_extra_11
+ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
+مرحبا، ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
+لو سمحت، ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
+ممكن تعدلوا بيانات الفاتورة؟ ممكن تساعدوني؟,Payment,payment_extra_12
+يعطيكم العافية، ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
+عندي سؤال، ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
+ممكن تعدلوا بيانات الفاتورة؟ بانتظار ردكم.,Payment,payment_extra_12
+مساء الخير، ممكن تعدلوا بيانات الفاتورة؟,Payment,payment_extra_12
