@@ -44,10 +44,11 @@ if st.button("صنّف الرسالة"):
             reverse=True,
         )
         label, score = ranked[0]
-        st.success(f"الفئة المتوقعة: {LABELS.get(label, label)}")
+        if score < 0.5:
+            st.warning("ما قدرت أحدد فئة مناسبة بثقة. الرسالة قد تكون خارج الفئات المتاحة؛ راجعها يدويًا.")
+        else:
+            st.success(f"الفئة المتوقعة: {LABELS.get(label, label)}")
         for category, probability in ranked:
             st.progress(float(probability),
                         text=f"{LABELS.get(category, category)} — {probability:.1%}")
-        if score < 0.5:
-            st.warning("النتيجة غير حاسمة. راجع الرسالة يدويًا.")
-        st.caption("هذه الدرجات تقديرية. النموذج تدرب على بيانات افتراضية وقد يخطئ.")
+        st.caption("الدرجات تقديرية وليست نسب ثقة مؤكدة. حد 50% للتنبيه فقط، وقد يخطئ النموذج حتى فوقه.")
