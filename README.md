@@ -45,6 +45,10 @@ With `random_state=42`, the current version scored **79.7% accuracy on 192 test 
 
 ## Limits and next work
 
+### Extra challenge set
+
+We also wrote 24 new fictional messages, four per class, in [challenge_cases.csv](challenge_cases.csv). They are kept out of training. Run `python evaluate_challenge.py` after `python train.py` to check the saved model. It got **22/24 (91.7%)** correct on this small set. The two errors crossed Account and Payment: a failed order with a card charge was predicted Account, and a missing login code was predicted Payment. This is an exploratory check written by the project authors, not a real-customer or blinded benchmark. It does not replace the 79.7% held-out evaluation above. Future training changes should leave this set untouched or use a new independent set for final evaluation.
+
 The six classes overlap. For example, a refund question may mention payment, and a delivery question may mention a product. The model still misses some Account, Delivery, and Returns examples. Scores are uncalibrated. A 100% score on this small synthetic set would not prove the model works on real customer messages.
 
 The next step is to collect or annotate a larger, genuinely diverse dataset with permission, keep an independent test set, and review misclassified messages. Avoid adding test examples to training and then reporting the old test score.
