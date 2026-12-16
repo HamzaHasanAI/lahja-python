@@ -9,6 +9,8 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 from sklearn.model_selection import GroupShuffleSplit
 from sklearn.pipeline import make_pipeline
 
+from feedback import APPROVED, read_rows
+
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "messages_improved.csv"
 MODEL_FILE = ROOT / "lahja_model.joblib"
@@ -66,9 +68,37 @@ def main():
     print("Representative errors:")
     print(errors.to_string(index=False))
 
-    # Evaluate first, then fit a separate deployable model on all available data.
+    # Keep the original held-out evaluation fixed. Reviewed examples only enter
+    # the final model; this metric does not measure any new class.
+    final_X, final_y = X, y
+    approved_rows = read_rows(APPROVED)
+    if approved_rows:
+        approved = pd.DataFrame(approved_rows, columns=["message", "label"])
+        approved = approved.dropna().astype(str)
+        approved["message"] = approved["message"].str.strip()
+        approved["label"] = approved["label"].str.strip()
+        approved = approved[(approved.message != "") & (approved.label != "")]
+        if (approved.groupby("message")["label"].nunique() > 1).any():
+            raise ValueError("An approved message has conflicting labels")
+        approved = approved.drop_duplicates("message")
+        approved = approved[~approved.message.isin(X)]
+        new_labels = set(approved.label) - set(y)
+        ready = {label for label in new_labels
+                 if (approved.label == label).sum() >= 8}
+        waiting = new_labels - ready
+        if waiting:
+            print("New classes waiting for 8 distinct approved messages:",
+                  {label: int((approved.label == label).sum()) for label in sorted(waiting)})
+        approved = approved[~approved.label.isin(waiting)]
+        if not approved.empty:
+            final_X = pd.concat([X, approved.message], ignore_index=True)
+            final_y = pd.concat([y, approved.label], ignore_index=True)
+            print("Approved examples used in final model:", len(approved))
+            print("Final model classes:", sorted(final_y.unique()))
+
+    # Evaluate first, then fit a separate deployable model on all usable data.
     final_model = new_model()
-    final_model.fit(X, y)
+    final_model.fit(final_X, final_y)
     joblib.dump(final_model, MODEL_FILE)
     print(f"Saved model to {MODEL_FILE}")
 

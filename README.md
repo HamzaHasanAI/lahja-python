@@ -25,6 +25,15 @@ python -m venv .venv
 
 On macOS or Linux, use `.venv/bin/python` in the last three commands. The training command evaluates the model and writes `lahja_model.joblib`. The model file is generated locally and is excluded from Git.
 
+### Add a category through review
+
+1. In the app, classify a message. Open **"التصنيف غلط؟ اقترح الفئة الصحيحة"** and choose an existing class or enter a new class name, such as `شراء`.
+2. Save the suggestion. It goes to a local `pending_examples.csv`; the model does not learn it yet.
+3. Open **"مراجعة الرسائل المحفوظة والتدريب"**. Read each message and its suggested class, then approve or discard it. Approved messages go to a local `approved_examples.csv`.
+4. Collect at least **8 distinct approved messages** for each new class, preferably with different wording and products. Click **"أعد تدريب النموذج بالأمثلة المعتمدة"**, then refresh the app. The next model includes the new class.
+
+Both feedback CSV files and the generated model stay on your computer and are ignored by Git. An eight-example class is only a starting point; it may still perform poorly. The training report's 79.7% held-out score evaluates the original six classes only and does **not** measure a newly added class. Keep separate examples for a new-class test before claiming an accuracy for it.
+
 ## How it works
 
 The CSV has `message`, `label`, and `group_id` columns. Each original message has eight closely related phrasings that share a `group_id`. There are 928 rows from 116 original messages, across six intents. [train.py](train.py) removes missing and duplicate rows, then uses `GroupShuffleSplit` so variants of the same original message cannot appear on both sides of the train/test split.
@@ -43,6 +52,7 @@ With `random_state=42`, the current version scored **79.7% accuracy on 192 test 
 4. **Product and Returns were missed.** On that split, recall for both was **0**. Inspection showed examples such as “القطعة مقاومة للماء؟” predicted as Returns and “وصلني منتج مكسور” predicted as Delivery. We wrote 44 additional original messages about product properties, returns, and payment, then generated related phrasings. Across five group-based folds, mean accuracy rose from **62.5% to 78.2%**. On the current split, Product recall is **32/32** and Returns recall is **32/48**.
 5. **The first practice UI did not use the model.** Its model load was under the empty-input branch and referenced a missing path. The published Streamlit app now loads the saved model from the repository folder and shows the six output scores.
 6. **An unsupported purchase request looked like a valid Returns prediction.** For "بدي أشتري كنب", the highest score was 46.7% for Returns even though purchase is not one of the six classes. The app now shows a manual-review warning instead of a success label when the top score is below 50%. This heuristic does not reliably detect every out-of-scope message because the model's scores are not calibrated.
+7. **One message cannot define a new class.** We added an explicit suggestion and approval workflow. Only reviewed examples enter the next final model, and a new class waits for eight distinct examples. Its quality still needs a separate test.
 
 ## Limits and next work
 

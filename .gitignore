@@ -4,3 +4,5 @@ __pycache__/
 *.joblib
 .env
 .streamlit/secrets.toml
+pending_examples.csv
+approved_examples.csv
